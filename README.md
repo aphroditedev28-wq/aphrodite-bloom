@@ -1,6 +1,6 @@
-© 2026 Joel Watts. All rights reserved.
+© 2026 Joel Watts. All products, software, builds, licenses, files, and source code distributed or referenced in this Discord server are copyrighted and owned exclusively by Joel Watts.
 
-This software and its source code are proprietary and confidential.
-Unauthorized copying, modification, reverse engineering, distribution,
-or use of this software, in whole or in part, is strictly prohibited
-without prior written permission from the copyright owner.
+Unauthorized leaking, copying, redistribution, resale, sublicensing, reverse engineering, or public sharing of any product or file is strictly prohibited.
+
+Access is non-transferable. Violations may result in permanent bans, license revocation, and legal enforcement.
+All rights reserved.
